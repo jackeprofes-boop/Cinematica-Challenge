@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se utilizar este software, cite a versão consultada."
+title: "Cinemática Challenge: jogo digital educacional para o ensino de Cinemática"
+type: software
+authors:
+  - family-names: "Figueredo"
+    given-names: "Jackeline Ribeiro"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/jackeprofes-boop/Cinematica-Challenge"
+abstract: "Protótipo educacional em Python e Tkinter com desafios, feedback formativo e simulação interativa de movimentos unidimensionais."
+keywords:
+  - Cinemática
+  - Ensino de Física
+  - Jogos digitais educacionais
+  - Simulação computacional
+  - Python
