@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+progresso.json
+cinematica_tentativas.csv
+.DS_Store
