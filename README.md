@@ -4,8 +4,6 @@
 
 Protótipo de jogo digital educacional destinado ao ensino de Cinemática. Integra desafios, feedback formativo, gráficos interativos e um laboratório de simulação de movimento unidimensional. Projeto acadêmico de Jackeline Ribeiro Figueredo, no âmbito da Especialização em Mídias Integradas na Educação do Instituto Federal de Santa Catarina (IFSC).
 
-![Interface inicial](imagens/01_painel_inicial.png)
-
 ## Objetivo pedagógico
 
 Disponibilizar um recurso que permita explorar relações entre posição, deslocamento, velocidade e aceleração, associando resolução de problemas e experimentação computacional. O material pode subsidiar atividades de ensino de Física, sem substituir a mediação docente.
@@ -68,19 +66,7 @@ O arquivo `test_cinematica.py` verifica funções físicas, inversões de movime
 
 O modelo pressupõe movimento unidimensional com aceleração constante. A simulação da queda livre utiliza o eixo positivo para baixo e não representa colisão com o solo ou resistência do ar. A pista usa escala adaptativa. O jogo é um protótipo funcional, não uma intervenção pedagógica validada. Os registros são descritivos e não demonstram causalmente ganho de aprendizagem. A avaliação com estudantes, se realizada, deve seguir as orientações institucionais e éticas aplicáveis. Teste o aplicativo no computador de destino antes de uma apresentação ou utilização em sala.
 
-## 8. Interface e documentação
-
-| Recurso | Captura de tela |
-|---|---|
-| Painel inicial | [Figura 1](imagens/01_painel_inicial.png) |
-| Desafio com gráfico | [Figura 2](imagens/02_desafio_grafico.png) |
-| Feedback formativo | [Figura 3](imagens/03_feedback_formativo.png) |
-| Laboratório virtual | [Figura 4](imagens/04_laboratorio_virtual.png) |
-| Desempenho (dados demonstrativos) | [Figura 5](imagens/05_painel_desempenho_demonstrativo.png) |
-
-![Laboratório virtual](imagens/04_laboratorio_virtual.png)
-
-Os dados da Figura 5 são demonstrativos e não representam resultados de uma pesquisa com estudantes.
+## 8. Documentação
 
 Consulte o [manual pedagógico](documentacao/manual.md), o [protocolo de validação](documentacao/testes.md) e o [histórico de versões](CHANGELOG.md).
 
